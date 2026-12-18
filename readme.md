@@ -1,4 +1,4 @@
-Hi, I'm Suraj Prasad 👋
+Hi, I'm Suraj Prasad
 
  **BCA Student | Aspiring Software Developer**
 
